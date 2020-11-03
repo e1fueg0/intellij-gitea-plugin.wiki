@@ -1,3 +1,0 @@
-- [Source code](https://github.com/e1fueg0/intellij-gitea-plugin)
-- [Jetbrains plugins repository](https://plugins.jetbrains.com/plugin/10896-gitea-issues-plugin)
-- [Installation help](https://www.jetbrains.com/help/idea/managing-plugins.html)
